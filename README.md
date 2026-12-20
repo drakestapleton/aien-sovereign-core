@@ -43,12 +43,12 @@ You are free to innovate, build, and adapt, but the lineage, foundational princi
 
 ### Linux & macOS (Apple Silicon / Intel)
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aien-dev/aien-sovereign-core/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/drakestapleton/aien-sovereign-core/main/install.sh | bash
 ```
 
 ### Windows (PowerShell)
 ```powershell
-iwr -useb https://raw.githubusercontent.com/aien-dev/aien-sovereign-core/main/install.ps1 | iex
+iwr -useb https://raw.githubusercontent.com/drakestapleton/aien-sovereign-core/main/install.ps1 | iex
 ```
 
 ---
